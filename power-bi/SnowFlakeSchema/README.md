@@ -18,6 +18,10 @@ One-to-many relationships
 Cross-filter direction
 
 # Tool Used
-Microsoft Power BI Desktop
-Power Query
-Model View> Manage Relationships 
+● Microsoft Power BI Desktop
+● Power Query
+● Model View> Manage Relationships 
+
+## Data Model Visualization
+
+![Snowflake Schema](./SnowFlake.png)
