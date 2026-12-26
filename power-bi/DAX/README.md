@@ -8,7 +8,9 @@ analysis, and data visualization.
 **1. Quarter Column (Qtr)**
 **DAX formula:**
 
+``` dax
 Qtr = QUARTER('Date'[Date])
+```
 
 The QUARTER() function extracts the quarter number (1–4) from a date.
 
@@ -26,7 +28,9 @@ The QUARTER() function extracts the quarter number (1–4) from a date.
 
 **DAX formula:**
 
+```dax
 Short_Month = LEFT('Date'[Month], 3)
+```
 
 The LEFT() function extracts the first three characters of the month name.
 
