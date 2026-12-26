@@ -34,7 +34,8 @@ Short_Month = LEFT('Date'[Month], 3)
 
 The LEFT() function extracts the first three characters of the month name.
 
-Example: January → Jan, February → Feb.
+Example: January → Jan, February → Feb
+
 **Impact on data analysis:**
 - Improves dashboard readability.
 
@@ -75,6 +76,7 @@ dimension tables using existing model relationships.
 - Preserves the original granularity of the sales data.
 - Demonstrates the use of relationships between fact
   and dimension tables in DAX.
+![Year_Sales_by_Color](Year_Sales_by_Color.png)
 
 **Note:** Creating a calculated table using ADDCOLUMNS()
 does not aggregate the sales data. It may also increase
