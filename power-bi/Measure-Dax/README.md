@@ -62,8 +62,8 @@ The implementation of the Running Total in Year and Total Revenue measures enabl
 
 These measures provide a foundation for developing interactive dashboards, monitoring business performance, and supporting data-driven decision-making.
 
-
-![Comparative_Table](Comparing_DAX_Expression.png)                ![Trend](comparing_trend_cumulative_vs_revenue_calculation.png)
+![Comparative_Table](Comparing_DAX_Expression.png)                
+![Trend](comparing_trend_cumulative_vs_revenue_calculation.png)
 
 
 
